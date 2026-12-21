@@ -10,7 +10,7 @@
 ### Linux (Ubuntu / Debian)
 ```bash
 sudo apt update && sudo apt install -y python3 python3-tk
-cd /home/aqib-ali/.gemini/antigravity/scratch/nashta-point-pos
+cd /path/to/nashta-point-pos
 python3 main.py
 ```
 

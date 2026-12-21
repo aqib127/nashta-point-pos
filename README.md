@@ -15,13 +15,16 @@ A complete, beginner-friendly, **100% offline** desktop POS and restaurant manag
 - **80mm Thermal Receipt Printing** — preview mode, USB device, LAN TCP, Serial, and CUPS printing with graceful error handling & test print
 - **Safe Database Backup & Restore** — SQLite online Backup API, integrity validation, automatic pre-restore safety backup
 
+> **Temporarily hidden in this delivery:** Inventory, Recipes, Purchases, Suppliers, and Expenses are not shown in the navigation. Their source modules remain included.
+
 ## Quick Start
 
 ```bash
-cd /home/aqib-ali/.gemini/antigravity/scratch/nashta-point-pos
+cd /path/to/nashta-point-pos
 python3 main.py
 ```
 
+On Windows, open a terminal in the extracted project folder and run `python main.py`.
 On first launch, create your single Owner/Admin username & password. You can optionally check **"Load editable sample Nashta menu, tables & ingredients"** to start with starter items (all editable!).
 
 ## Run Automated Tests
