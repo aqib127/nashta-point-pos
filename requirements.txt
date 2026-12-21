@@ -1,0 +1,19 @@
+# Nashta Point — Offline Desktop POS & Management System
+#
+# Core Requirement:
+#   Python 3.10+ with built-in Tkinter & SQLite3 (runs 100% offline with zero
+#   mandatory third-party packages!).
+#
+# Optional enhancement packages (install in a .venv if you want them):
+#   Pillow>=10.0.0          # Product images & restaurant logo display
+#   pyserial>=3.5           # Direct serial/COM port 80mm thermal printers
+#   openpyxl>=3.1.0         # Native .xlsx Excel report export (CSV works built-in)
+#   matplotlib>=3.8.0       # Optional (app includes built-in offline canvas charts)
+#   python-escpos>=3.0      # Optional (app includes built-in raw ESC/POS commands)
+#   pyinstaller>=6.0.0      # Packaging into a standalone desktop executable
+
+# Uncomment any optional packages you want to install:
+# Pillow>=10.0.0
+# pyserial>=3.5
+# openpyxl>=3.1.0
+# pyinstaller>=6.0.0
