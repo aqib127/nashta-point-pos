@@ -27,6 +27,18 @@ python3 main.py
 On Windows, open a terminal in the extracted project folder and run `python main.py`.
 On first launch, create your single Owner/Admin username & password. You can optionally check **"Load editable sample Nashta menu, tables & ingredients"** to start with starter items (all editable!).
 
+## Windows Client Delivery (No commands for client)
+
+The client should receive a single file: **`NashtaPointPOS_Setup.exe`**. They download it, double-click it, and the installer creates a desktop shortcut automatically.
+
+**How to produce the installer (owner/build machine):**
+- **Easiest (no Windows PC needed):** Push to GitHub and run the **Actions → Build Windows Installer** workflow (`.github/workflows/windows-installer.yml`). Download the artifact, extract `NashtaPointPOS_Setup.exe`, then upload it to Google Drive and share the link.
+- **On a Windows PC:** Install Python 3.10+ and [Inno Setup 6](https://jrsoftware.org/isinfo.php), then double-click `build-windows-installer.bat` (or run `python scripts/build_windows_release.py`). The installer is created at `dist/installer/NashtaPointPOS_Setup.exe`.
+
+See [Client Share Instructions](docs/CLIENT_SHARE_INSTRUCTIONS.md) for the exact owner/client steps.
+
+> Note: The Windows installer must be built on Windows (the GitHub Actions workflow handles this). A Linux build will not run on Windows.
+
 ## Run Automated Tests
 
 ```bash
