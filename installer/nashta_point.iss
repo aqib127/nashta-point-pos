@@ -4,7 +4,7 @@
 #define AppExeName "NashtaPointPOS.exe"
 
 [Setup]
-AppId={{7B69031C-37AB-4AB3-9130-E3C8D97C0416}
+AppId={7B69031C-37AB-4AB3-9130-E3C8D97C0416}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppPublisher={#AppPublisher}
